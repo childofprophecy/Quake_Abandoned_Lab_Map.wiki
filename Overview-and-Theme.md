@@ -1,3 +1,6 @@
+# Overview
+Colosseum is going to be a quake made for a 2-4 player FFA. 
+
 For my level, I would like to make it so it feels like a battle arena like in some sort of colosseum.
 The map would have an open ceiling with the background having a resemblance of a colosseum
 as if NPCs are watching the match unfold. The map will contain a maze-like structure that will
