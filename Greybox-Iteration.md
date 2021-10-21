@@ -52,3 +52,7 @@ The hallway above the rocket launcher has been changed to give the level more gi
 [2nd Floor Hallway -- After Change](https://imgur.com/Gl7Tpes)
 
 The whole entire hallway is now a big area full of water that players can go through and fight other players while swimming. Several entrances and exits were made to give players enough time to get out before drowning and go to paths that lead to pick-ups and a drop down to the rocket launcher.
+
+## Vent Changes
+
+The vents have been enlarged to make sure it more consistent to rocket jump through. However, the vent above the double barrel shotgun was not changed. 2 new vents were added to avoid dead ends due to the 2nd floor's new structure. 
