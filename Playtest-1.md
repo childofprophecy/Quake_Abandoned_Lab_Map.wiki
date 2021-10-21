@@ -1,6 +1,6 @@
 The first playtest was successful and the testers were able to give feedback on the level on how it could be improved.
 
-``![First Image of Survey](file:///C:/Users/Luis%20Molina/Downloads/x0E0EtB%20-%20Imgur.png)
+![First Image of Survey](file:///C:/Users/Luis%20Molina/Downloads/x0E0EtB%20-%20Imgur.png)
 
 * The Pick-ups in the level seem to be well received but there still some things to change
 * The use of Pick-up locations are very well received as it made players have to use the map to get these pick-ups
