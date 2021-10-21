@@ -40,3 +40,15 @@ The third alternative was done on the blank hallway that had the med-kit and ven
 [Third Alternative -- After Change 2](https://imgur.com/xvGM4SQ)
 
 Instead of a blank hallway, I changed it so player can go through a water duct that they can use to swim up a floor or down a floor. This way players will now have some way to go up and down the floors from all 4 sides of the map. 
+
+## 2nd Floor Hallway Change
+
+The hallway above the rocket launcher has been changed to give the level more gimmicks that will give players more unique interactions as they play within the area.
+
+![2nd Floor Hallway -- Before Change](https://imgur.com/Haw6w07)
+[2nd Floor Hallway -- Before Change](https://imgur.com/Haw6w07)
+
+![2nd Floor Hallway -- After Change](https://imgur.com/Gl7Tpes)
+[2nd Floor Hallway -- After Change](https://imgur.com/Gl7Tpes)
+
+The whole entire hallway is now a big area full of water that players can go through and fight other players while swimming. Several entrances and exits were made to give players enough time to get out before drowning and go to paths that lead to pick-ups and a drop down to the rocket launcher.
